@@ -86,9 +86,9 @@ reaction_on_message_received = false
 
 [UI]
 # Name of the assistant.
-name = "Assistant"
+name = "Nutrition Guide"
 
-# default_theme = "dark"
+# default_theme = "light"
 
 # layout = "wide"
 
